@@ -1,0 +1,6 @@
+{
+  "name": "nironi-golive",
+  "version": "0.1.0",
+  "description": "Riprende la chiusura lavori e la preparazione go-live di Nironi Gioielli (staging WordPress/Elementor/WooCommerce) con stato, regole e task residui.",
+  "author": { "name": "Propaganda Adv" }
+}
